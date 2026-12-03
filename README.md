@@ -4,7 +4,7 @@ Download installers and portable builds for PHINs products.
 
 ## PHINs Agent
 
-PHINs Agent is a terminal-native AI coding agent.
+PHINs Agent is a terminal-native AI coding agent. [Download v0.1.0](https://github.com/phins-group/phins-releases/releases/tag/phins-agent-v0.1.0).
 
 | Platform | Architecture |
 | --- | --- |
