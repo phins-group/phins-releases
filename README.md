@@ -8,9 +8,9 @@ PHINs Agent is a terminal-native AI agent for data analysis, business-flow analy
 
 | Platform | Architecture | Download |
 | --- | --- | --- |
-| macOS | Apple Silicon (ARM64), Intel (x64) | [v0.2.4](https://github.com/phins-group/phins-releases/releases/tag/phins-agent-v0.2.4) |
-| Linux | ARM64, x64 | [v0.2.4](https://github.com/phins-group/phins-releases/releases/tag/phins-agent-v0.2.4) |
-| Windows | x64 | [v0.2.4](https://github.com/phins-group/phins-releases/releases/tag/phins-agent-v0.2.4) |
+| macOS | Apple Silicon (ARM64), Intel (x64) | [v0.2.5](https://github.com/phins-group/phins-releases/releases/tag/phins-agent-v0.2.5) |
+| Linux | ARM64, x64 | [v0.2.5](https://github.com/phins-group/phins-releases/releases/tag/phins-agent-v0.2.5) |
+| Windows | x64 | [v0.2.5](https://github.com/phins-group/phins-releases/releases/tag/phins-agent-v0.2.5) |
 
 Find published builds, installation instructions, and SHA-256 checksums on the [Releases](https://github.com/phins-group/phins-releases/releases) page.
 
