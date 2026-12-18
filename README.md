@@ -29,4 +29,12 @@ PHINs Nexus is a self-hosted knowledge base. Upload documents in the web Console
 docker pull ghcr.io/phins-group/phins-nexus-server:0.1.0
 ```
 
+To let AI agents read Nexus, use the read-only MCP server `@phins/nexus-mcp` (Node.js 24):
+
+```sh
+npx -y @phins/nexus-mcp@0.1.0
+```
+
+It is also attached, with its checksum, to the [phins-nexus-mcp-v0.1.0](https://github.com/phins-group/phins-releases/releases/tag/phins-nexus-mcp-v0.1.0) release for offline installation.
+
 See the [Nexus guide](nexus/README.md) to set it up. Nexus is proprietary; see its [licence](nexus/LICENSE) and [third-party notices](nexus/THIRD_PARTY_NOTICES.md).

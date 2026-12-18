@@ -125,3 +125,15 @@ available from the Debian archive (<https://sources.debian.org/>,
 years after each image is published.
 
 No speech model is included. Operators supply their own model under its licence.
+
+## npm package `@phins/nexus-mcp`
+
+The package bundles the PHINs Nexus SDK and these components, each with its
+licence text in `node_modules/<name>/LICENSE`:
+
+| Component                          | Licence    |
+| ---------------------------------- | ---------- |
+| @modelcontextprotocol/server 2.5.0 | Apache-2.0 |
+| @modelcontextprotocol/core 2.5.0   | Apache-2.0 |
+| @opentelemetry/api 1.9.1           | Apache-2.0 |
+| zod 4.6.7                          | MIT        |

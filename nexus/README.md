@@ -88,6 +88,18 @@ Open <http://127.0.0.1:4780/console/> and sign in.
 The REST API is under `/v1`. Every request needs a token and only sees the
 workspace that token belongs to.
 
+## Connect AI agents
+
+The read-only MCP server [`@phins/nexus-mcp`](https://www.npmjs.com/package/@phins/nexus-mcp)
+lets AI agents list, search and cite your knowledge bases. Create a token in
+**Settings → Access**, then run it with Node.js 24:
+
+```sh
+NEXUS_URL=http://127.0.0.1:4780 NEXUS_TOKEN=<token> npx -y @phins/nexus-mcp@0.1.0
+```
+
+Its README shows how to add it to PHINs Agent and other MCP clients.
+
 ## Enable PDF, OCR and speech
 
 Use the `0.1.0-media` tag and give Nexus a configuration file and a
