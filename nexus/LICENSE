@@ -1,0 +1,23 @@
+PHINs Nexus — Proprietary License
+
+Copyright (c) 2026 PHINs. All rights reserved.
+
+PHINs grants you a non-exclusive, non-transferable, revocable licence to
+download and run the PHINs Nexus container images that PHINs publishes, without
+modification, for your own internal use.
+
+You may not, without written permission from PHINs:
+
+- copy, modify, translate, decompile or create derivative works of the
+  software, except as the law allows despite this restriction;
+- redistribute, sell, sublicense, rent or publish the software or images, or
+  offer them as a hosted service to third parties;
+- remove or alter this notice, the brand assets or third-party notices.
+
+Third-party components in the images keep their own licences, listed in
+THIRD_PARTY_NOTICES.md. This licence does not restrict your rights under them.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NON-INFRINGEMENT. IN NO EVENT SHALL PHINs BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
